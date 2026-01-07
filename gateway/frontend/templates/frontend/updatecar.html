@@ -1,0 +1,37 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Update Car</title>
+  <link href="{% static 'css/bootstrap.min.css' %}" rel="stylesheet">
+  <link href="{% static 'css/style.css' %}" rel="stylesheet">
+</head>
+<body>
+
+<div class="container-fluid">
+
+<h1>Update Car Data</h1>
+
+<form method="post">
+  {% csrf_token %}
+
+  <input name="id" placeholder="ID" required><br><br>
+
+  <select name="ms" required>
+    <option value="MS1">MS1</option>
+    <option value="MS2">MS2</option>
+    <option value="MS3">MS3</option>
+  </select><br><br>
+
+  <input name="carName" placeholder="Name"><br><br>
+  <input name="carBrand" placeholder="Brand"><br><br>
+  <input name="carModel" placeholder="Model"><br><br>
+  <input name="carPrice" placeholder="Price"><br><br>
+
+  <button type="submit">Update</button>
+</form>
+
+</div>
+</body>
+</html>
