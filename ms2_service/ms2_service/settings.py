@@ -77,7 +77,7 @@ WSGI_APPLICATION = 'ms2_service.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'DB-A.db',
+        'NAME': BASE_DIR.parent / 'ms1_service' / 'DB-A.db',
     }
 }
 
